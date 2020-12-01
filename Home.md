@@ -1,7 +1,7 @@
-php7.4
-composer create-project --prefer-dist laravel/laravel {project_name}
-php artisan migrate
-composer req laravel/ui
-composer install
-php artisan ui vue --auth
-npm install && npm run dev
+* php7.4
+* composer create-project --prefer-dist laravel/laravel {project_name}
+* php artisan migrate
+* composer req laravel/ui
+* composer install
+* php artisan ui vue --auth
+* npm install && npm run dev
